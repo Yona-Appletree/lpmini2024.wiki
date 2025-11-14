@@ -12,6 +12,7 @@ engine. This section lists them with their benefits and difficulties.
 ### Per-frame partial evaluation
 
 Benefit: Medium
+
 Difficulty: Medium
 
 For lpscript shader pipeline steps, we could partially evaluate the shaders
@@ -24,6 +25,7 @@ well, such as branch elimination, constant folding, etc.
 ### Shader masking
 
 Benefit: Medium
+
 Difficulty: Medium
 
 Not all pixels in the textures are sampled by fixtures, and are thusly wasted
@@ -38,6 +40,7 @@ fixtures.
 ### Native shader compilation
 
 Benefit: High
+
 Difficulty: High
 
 We could compile the shaders natively on the device using a cranelift or similar
@@ -52,6 +55,7 @@ mitigations that could used to mitigate the impact of performance issues.
 ### Frame interpolation
 
 Benefit: High (in some cases)
+
 Difficulty: Medium
 
 Linear interpolation between frames could be used to achieve a consistent frame
@@ -67,6 +71,7 @@ effect without user input, so this would increase UX complexity.
 ### Dynamic resolution scaling
 
 Benefit: Medium
+
 Difficulty: Easy
 
 The size of the images used by the rendering pipeline could by dynamically
